@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 300px;
+  margin: 0;
+  color: #17211b;
+  background: #f5f8f6;
+  font: 14px/1.45 system-ui, sans-serif;
+}
+
+.panel {
+  padding: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.shield {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border-radius: 12px;
+  color: #fff;
+  background: #17834c;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+h1,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: 17px;
+}
+
+.brand p,
+.note {
+  color: #65736b;
+}
+
+.status-row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 22px 0 14px;
+  font-weight: 600;
+}
+
+.status-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #9aa59f;
+}
+
+.status-dot.on {
+  background: #17834c;
+}
+
+.status-dot.off {
+  background: #a56b13;
+}
+
+button {
+  width: 100%;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 8px;
+  color: #fff;
+  background: #17834c;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+button[aria-pressed="false"] {
+  background: #46534b;
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.note {
+  margin-top: 14px;
+  font-size: 12px;
+}
+
+.error {
+  margin-top: 12px;
+  color: #a12424;
+  font-size: 12px;
+}

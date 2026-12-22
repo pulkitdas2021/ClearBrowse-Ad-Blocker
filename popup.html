@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ClearBrowse</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="panel">
+      <div class="brand">
+        <span class="shield" aria-hidden="true">✓</span>
+        <div>
+          <h1>ClearBrowse</h1>
+          <p>Ad blocker</p>
+        </div>
+      </div>
+      <div class="status-row">
+        <span id="status-dot" class="status-dot" aria-hidden="true"></span>
+        <span id="status" role="status">Checking status…</span>
+      </div>
+      <button id="toggle" type="button" disabled>Loading…</button>
+      <p class="note">Blocks requests to a small list of common ad and tracking domains.</p>
+      <p id="error" class="error" role="alert" hidden></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

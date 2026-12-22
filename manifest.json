@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "ClearBrowse Ad Blocker",
+  "version": "1.0.0",
+  "description": "Blocks requests to a small list of common advertising and tracking domains.",
+  "permissions": [
+    "declarativeNetRequest"
+  ],
+  "action": {
+    "default_title": "ClearBrowse Ad Blocker",
+    "default_popup": "popup.html"
+  },
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ads",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  }
+}
